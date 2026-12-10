@@ -133,21 +133,21 @@ Release builds and GitHub Releases are driven entirely by Git tags or manual dis
 
 ### 8.1. Publishing a Release via Git Tag
 
-To release a specific version of SageMath (e.g. `10.9`, `10.10`):
+To release a specific version of SageMath (e.g. `10.10`):
 
 ```bash
 # 1. Create an annotated tag matching SageMath's version
-git tag -a v10.9 -m "Release SageMath v10.9"
+git tag -a v10.10 -m "Release SageMath v10.10"
 
 # 2. Push the tag to GitHub
-git push origin v10.9
+git push origin v10.10
 ```
 
 #### What Happens Automatically:
-1. GitHub Actions detects the tag push (`v10.9`).
-2. The workflow parses `SAGELITE_VERSION=10.9` and instructs `micromamba` to build that exact version.
+1. GitHub Actions detects the tag push (`v10.10`).
+2. The workflow parses `SAGELITE_VERSION=10.10` and instructs `micromamba` to build that exact version.
 3. Both `x86_64` and `aarch64` runners compile, strip, package, and execute the 5-tier test suite.
-4. If tests pass, GitHub Actions creates a GitHub Release titled **`SageMath v10.9`** and attaches:
+4. If tests pass, GitHub Actions creates a GitHub Release titled **`SageMath v10.10`** and attaches:
    * `sagemath-portable-x86_64.tar.zst`
    * `sagemath-portable-x86_64.tar.zst.sha256`
    * `sagemath-portable-aarch64.tar.zst`
@@ -171,7 +171,7 @@ You can also trigger builds and releases without tagging:
 1. Navigate to the **Actions** tab in your GitHub repository.
 2. Select **Build and Release sagelite**.
 3. Click **Run workflow**:
-   * Specify `version` (e.g. `10.9`, `10.10`, or `latest`).
+   * Specify `version` (e.g. `10.10`, or `latest`).
    * Check **Publish as GitHub Release** if you want to publish directly to GitHub Releases.
 
 ---

@@ -44,7 +44,7 @@ echo "==> Using micromamba at: $(command -v micromamba)"
 echo "==> Building recipe: $RECIPE_FILE"
 echo "==> Target output: $OUTPUT_ARCHIVE"
 
-# Check if a specific version was requested (e.g. from a release tag like v10.9 or 10.9)
+# Check if a specific version was requested (e.g. from a release tag like v10.10 or 10.10)
 EXTRA_SPECS=()
 if [ -n "${SAGELITE_VERSION:-}" ] && [ "${SAGELITE_VERSION:-}" != "latest" ]; then
   SAGE_TAG="${SAGELITE_VERSION#v}"

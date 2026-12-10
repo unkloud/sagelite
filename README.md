@@ -17,10 +17,10 @@ Installs the latest release of `sagelite` to `~/.local/share/sagelite` and symli
 curl -fsSL https://raw.githubusercontent.com/unkloud/sagelite/master/scripts/install.sh | bash
 ```
 
-To install a specific version (e.g. `10.9`):
+To install a specific version (e.g. `10.10`):
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/unkloud/sagelite/master/scripts/install.sh | bash -s -- 10.9
+curl -fsSL https://raw.githubusercontent.com/unkloud/sagelite/master/scripts/install.sh | bash -s -- 10.10
 ```
 
 To install to a custom directory:

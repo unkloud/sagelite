@@ -37,7 +37,7 @@ while [[ $# -gt 0 ]]; do
       echo "Usage: curl -fsSL https://.../install.sh | bash -s -- [VERSION] [OPTIONS]"
       echo ""
       echo "Arguments:"
-      echo "  VERSION             Optional release version tag (default: latest release, e.g. 10.9)"
+      echo "  VERSION             Optional release version tag (default: latest release, e.g. 10.10)"
       echo ""
       echo "Options:"
       echo "  -d, --dir=PATH      Installation target directory (default: ~/.local/share/sagelite)"

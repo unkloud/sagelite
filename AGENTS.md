@@ -90,7 +90,7 @@ sagelite/
 ./scripts/build.sh
 
 # 2. Or build with explicit version pinning:
-SAGELITE_VERSION=10.9 ./scripts/build.sh
+SAGELITE_VERSION=10.10 ./scripts/build.sh
 ```
 
 ### 4.2. Local Verification Testing
@@ -114,7 +114,7 @@ tar --zstd -xf artifacts/sagemath-portable-x86_64.tar.zst -C /tmp/test-sagelite
 ./scripts/install.sh
 
 # Install specific version:
-./scripts/install.sh 10.9
+./scripts/install.sh 10.10
 
 # Uninstall:
 ./scripts/uninstall.sh -y
@@ -124,8 +124,8 @@ tar --zstd -xf artifacts/sagemath-portable-x86_64.tar.zst -C /tmp/test-sagelite
 
 ```bash
 # Create and push a signed tag matching SageMath's version:
-git tag -s v10.9 -m "Release SageMath v10.9"
-git push origin v10.9
+git tag -s v10.10 -m "Release SageMath v10.10"
+git push origin v10.10
 ```
 
 GitHub Actions will automatically build, test across `x86_64` and `aarch64`, generate checksums, and publish the GitHub Release.

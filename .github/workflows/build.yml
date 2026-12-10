@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'SageMath version (e.g. 10.9, 10.10, or "latest" to track conda-forge 10.*)'
+        description: 'SageMath version (e.g. 10.10, or "latest" to track conda-forge 10.*)'
         required: false
         default: 'latest'
         type: string
